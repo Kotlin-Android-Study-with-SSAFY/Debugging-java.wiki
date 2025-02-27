@@ -17,7 +17,11 @@ Welcome to the Debugging-java wiki!
 
 ## Problem
 [1. Object](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/1.-Object-Control-(%60com.ssafy.object%60-package))
+
 [2. Collection](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/2.-Collection-(com.ssafy.collection-package))
+
 [3. Exception](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/3.-Exception-(com.ssafy.exception-package))
+
 [4. File IO](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/4.-File-IO-(com.ssafy.io-package))
+
 [5. Modifier](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/5.-Modifier-(com.ssafy.modifier-package))
