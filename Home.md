@@ -16,10 +16,7 @@ Welcome to the Debugging-java wiki!
 ```
 
 ## Problem
-### 1. Object Control (`com.ssafy.object` package)
-
-`Person` 객체의 `public boolean equals(Object obj)`, `public int hashCode()` 함수를 적절히 작성하여 `EqualsTest`를 통과하세요.
-
+[1. Object](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/1.-Object-Control-(%60com.ssafy.object%60-package))
 ### 2. Collection (`com.ssafy.collection ` package)
 
 2-1. `Car` 객체의 Comparable 인터페이스 함수를 적절히 구현해서 `SortComparableTest`를 통과하세요.
