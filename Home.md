@@ -25,3 +25,5 @@ Welcome to the Debugging-java wiki!
 [4. File IO](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/4.-File-IO-(com.ssafy.io-package))
 
 [5. Modifier](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/5.-Modifier-(com.ssafy.modifier-package))
+
+[6. 그 외 예상 질문들](https://github.com/Kotlin-Android-Study-with-SSAFY/Debugging-java/wiki/6.-etc)
